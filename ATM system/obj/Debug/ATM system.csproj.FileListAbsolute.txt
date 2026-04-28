@@ -1,0 +1,7 @@
+C:\Users\sinaw\source\repos\ATM system\ATM system\bin\Debug\ATM system.exe.config
+C:\Users\sinaw\source\repos\ATM system\ATM system\bin\Debug\ATM system.exe
+C:\Users\sinaw\source\repos\ATM system\ATM system\bin\Debug\ATM system.pdb
+C:\Users\sinaw\source\repos\ATM system\ATM system\obj\Debug\ATM system.csproj.AssemblyReference.cache
+C:\Users\sinaw\source\repos\ATM system\ATM system\obj\Debug\ATM system.csproj.CoreCompileInputs.cache
+C:\Users\sinaw\source\repos\ATM system\ATM system\obj\Debug\ATM system.exe
+C:\Users\sinaw\source\repos\ATM system\ATM system\obj\Debug\ATM system.pdb
